@@ -18,7 +18,7 @@ public:
             }
             else{
                 avg = llabs((till_sum / (i + 1)) -
-                          (total_sum / (nums.size() - i - 1)));
+                          (total_sum / (nums.size() - i - 1))); //lonh long abs
             }
 
             if(avg<mini_avg){
